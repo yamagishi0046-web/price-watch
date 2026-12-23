@@ -23,11 +23,11 @@
 
 - [27インチモニターの相場と買い時](https://yamagishi0046-web.github.io/price-watch/monitor-27/): 中央値 20,499円、判定「いつも通りの相場」（12/22時点・57件）。平文: https://yamagishi0046-web.github.io/price-watch/monitor-27/index.md
 - [KVM切替器の相場と買い時](https://yamagishi0046-web.github.io/price-watch/kvm-switch/): 中央値 6,868円、判定「いつも通りの相場」（12/18時点・44件）。平文: https://yamagishi0046-web.github.io/price-watch/kvm-switch/index.md
-- [NVMeケースの相場と買い時](https://yamagishi0046-web.github.io/price-watch/nvme-case/): 中央値 2,999円、判定「いつも通りの相場」（12/17時点・31件）。平文: https://yamagishi0046-web.github.io/price-watch/nvme-case/index.md
+- [NVMeケースの相場と買い時](https://yamagishi0046-web.github.io/price-watch/nvme-case/): 中央値 3,124円、判定「いつも通りの相場」（12/24時点・28件）。平文: https://yamagishi0046-web.github.io/price-watch/nvme-case/index.md
 - [USB-Cハブの相場と買い時](https://yamagishi0046-web.github.io/price-watch/usb-c-hub/): 中央値 3,330円、判定「いつも通りの相場」（12/23時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/usb-c-hub/index.md
 - [Webカメラの相場と買い時](https://yamagishi0046-web.github.io/price-watch/webcam/): 中央値 2,999円、判定「いつも通りの相場」（12/21時点・43件）。平文: https://yamagishi0046-web.github.io/price-watch/webcam/index.md
 - [Wi-Fiルーターの相場と買い時](https://yamagishi0046-web.github.io/price-watch/wifi-router/): 中央値 14,960円、判定「いつも通りの相場」（12/23時点・56件）。平文: https://yamagishi0046-web.github.io/price-watch/wifi-router/index.md
-- [ノートPCスタンドの相場と買い時](https://yamagishi0046-web.github.io/price-watch/laptop-stand/): 中央値 2,980円、判定「いつも通りの相場」（12/17時点・59件）。平文: https://yamagishi0046-web.github.io/price-watch/laptop-stand/index.md
+- [ノートPCスタンドの相場と買い時](https://yamagishi0046-web.github.io/price-watch/laptop-stand/): 中央値 2,952円、判定「いつも通りの相場」（12/24時点・59件）。平文: https://yamagishi0046-web.github.io/price-watch/laptop-stand/index.md
 - [メカニカルキーボードの相場と買い時](https://yamagishi0046-web.github.io/price-watch/mechanical-kb/): 中央値 10,699円、判定「いつも通りの相場」（12/18時点・47件）。平文: https://yamagishi0046-web.github.io/price-watch/mechanical-kb/index.md
 - [モニターアームの相場と買い時](https://yamagishi0046-web.github.io/price-watch/monitor-arm/): 中央値 7,515円、判定「いつも通りの相場」（12/23時点・40件）。平文: https://yamagishi0046-web.github.io/price-watch/monitor-arm/index.md
 - [モバイルバッテリーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/power-bank/): 中央値 4,194円、判定「いつも通りの相場」（12/19時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/power-bank/index.md
@@ -50,12 +50,12 @@
 - [ノンフライヤーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/air-fryer/): 中央値 14,140円、判定「いつも通りの相場」（12/18時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/air-fryer/index.md
 - [ホットプレートの相場と買い時](https://yamagishi0046-web.github.io/price-watch/hot-plate/): 中央値 7,980円、判定「いつも通りの相場」（12/21時点・57件）。平文: https://yamagishi0046-web.github.io/price-watch/hot-plate/index.md
 - [ミキサーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/blender/): 中央値 7,238円、判定「いつも通りの相場」（12/19時点・38件）。平文: https://yamagishi0046-web.github.io/price-watch/blender/index.md
-- [浄水ポットの相場と買い時](https://yamagishi0046-web.github.io/price-watch/water-server/): 中央値 4,488円、判定「いつも通りの相場」（12/17時点・59件）。平文: https://yamagishi0046-web.github.io/price-watch/water-server/index.md
+- [浄水ポットの相場と買い時](https://yamagishi0046-web.github.io/price-watch/water-server/): 中央値 4,455円、判定「いつも通りの相場」（12/24時点・59件）。平文: https://yamagishi0046-web.github.io/price-watch/water-server/index.md
 - [炊飯器の相場と買い時](https://yamagishi0046-web.github.io/price-watch/rice-cooker/): 中央値 15,240円、判定「いつも通りの相場」（12/21時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/rice-cooker/index.md
 - [電子レンジの相場と買い時](https://yamagishi0046-web.github.io/price-watch/microwave/): 中央値 17,980円、判定「いつも通りの相場」（12/22時点・58件）。平文: https://yamagishi0046-web.github.io/price-watch/microwave/index.md
 - [電気ケトルの相場と買い時](https://yamagishi0046-web.github.io/price-watch/electric-kettle/): 中央値 6,480円、判定「いつも通りの相場」（12/18時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/electric-kettle/index.md
-- [オフィスチェアの相場と買い時](https://yamagishi0046-web.github.io/price-watch/office-chair/): 中央値 16,540円、判定「いつも通りの相場」（12/17時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/office-chair/index.md
-- [キャットタワーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/cat-tower/): 中央値 10,010円、判定「いつも通りの相場」（12/17時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/cat-tower/index.md
+- [オフィスチェアの相場と買い時](https://yamagishi0046-web.github.io/price-watch/office-chair/): 中央値 16,390円、判定「いつも通りの相場」（12/24時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/office-chair/index.md
+- [キャットタワーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/cat-tower/): 中央値 10,450円、判定「いつも通りの相場」（12/24時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/cat-tower/index.md
 - [シュレッダーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/shredder/): 中央値 11,810円、判定「いつも通りの相場」（12/20時点・38件）。平文: https://yamagishi0046-web.github.io/price-watch/shredder/index.md
 - [デスクライトの相場と買い時](https://yamagishi0046-web.github.io/price-watch/led-desk-lamp/): 中央値 2,780円、判定「いつも通りの相場」（12/22時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/led-desk-lamp/index.md
 - [ペット給水器の相場と買い時](https://yamagishi0046-web.github.io/price-watch/pet-water/): 中央値 3,980円、判定「いつも通りの相場」（12/18時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/pet-water/index.md
@@ -66,9 +66,9 @@
 - [ドライヤーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/hair-dryer/): 中央値 8,040円、判定「いつも通りの相場」（12/23時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/hair-dryer/index.md
 - [ロボット掃除機の相場と買い時](https://yamagishi0046-web.github.io/price-watch/robot-vacuum/): 中央値 39,800円、判定「いつも通りの相場」（12/19時点・59件）。平文: https://yamagishi0046-web.github.io/price-watch/robot-vacuum/index.md
 - [加湿器の相場と買い時](https://yamagishi0046-web.github.io/price-watch/humidifier/): 中央値 6,235円、判定「いつも通りの相場」（12/21時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/humidifier/index.md
-- [空気清浄機の相場と買い時](https://yamagishi0046-web.github.io/price-watch/air-purifier/): 中央値 16,995円、判定「いつも通りの相場」（12/17時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/air-purifier/index.md
+- [空気清浄機の相場と買い時](https://yamagishi0046-web.github.io/price-watch/air-purifier/): 中央値 16,210円、判定「いつも通りの相場」（12/24時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/air-purifier/index.md
 - [除湿機の相場と買い時](https://yamagishi0046-web.github.io/price-watch/dehumidifier/): 中央値 19,989円、判定「いつも通りの相場」（12/23時点・60件）。平文: https://yamagishi0046-web.github.io/price-watch/dehumidifier/index.md
-- [電気シェーバーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/shaver/): 中央値 6,730円、判定「いつも通りの相場」（12/17時点・46件）。平文: https://yamagishi0046-web.github.io/price-watch/shaver/index.md
+- [電気シェーバーの相場と買い時](https://yamagishi0046-web.github.io/price-watch/shaver/): 中央値 6,980円、判定「いつも通りの相場」（12/24時点・45件）。平文: https://yamagishi0046-web.github.io/price-watch/shaver/index.md
 
 ## その他
 
